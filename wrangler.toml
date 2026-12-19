@@ -1,0 +1,8 @@
+name = "other-half"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "./public"
+
+# Run `npx wrangler kv namespace create STRIPS` and paste the id it prints here.
+[[kv_namespaces]]
+binding = "STRIPS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
